@@ -1,0 +1,25 @@
+# Chesapeake Eligibility Requirements Guide
+
+> Informational article about why eligibility requirements may differ for residents of Chesapeake, Virginia.
+
+## Main page
+- [Why Eligibility Requirements Differ for Chesapeake Residents](https://YOUR-GITHUB-USERNAME.github.io/chesapeake-eligibility-requirements-guide/)
+
+## Topics covered
+- State rules versus local administration
+- Service-area boundaries and residency
+- Income and household size
+- Age, family status, and medical documentation
+- Prior participation and overlapping benefits
+- Preparing documents and checking official criteria
+
+## Related resource
+- [MedCert: Medical Marijuana Card Chesapeake](https://medcert.us/medical-marijuana-card-chesapeake/)
+
+## Scope and limitations
+This site provides general informational content, not legal, medical, or benefits advice. Eligibility depends on the specific program and current official rules. Readers should verify requirements with the responsible agency or a qualified professional.
+
+## Site files
+- `/index.html`
+- `/sitemap.xml`
+- `/robots.txt`
